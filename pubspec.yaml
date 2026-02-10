@@ -1,0 +1,40 @@
+name: itba3ly
+description: "A new Flutter project."
+
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# Defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.8 <4.0.0" # Adjusted for the latest stable SDK version
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.7
+  webview_flutter: ^4.13.1 # Adjusted to the latest available version
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/fonts/
+
+fonts:
+  - family: Cairo
+    fonts:
+      - asset: assets/fonts/cairo.ttf
+
+
+
